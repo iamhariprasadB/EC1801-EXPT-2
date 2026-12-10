@@ -126,11 +126,25 @@ Y_OR = A+B
 Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
-# OUTPUT
+# SIMULATION OUTPUT
 
 <img width="1392" height="415" alt="Output" src="https://github.com/user-attachments/assets/1837b740-3f19-4d0d-b07a-329be6ecf755" />
 <img width="1797" height="966" alt="Waveform" src="https://github.com/user-attachments/assets/221e5b05-8523-429b-b443-7374e6f78ca3" />
- 
+
+# HARDWARE OUTPUT 
+NOT GATE :
+
+<img width="1200" height="1600" alt="NOT GATE" src="https://github.com/user-attachments/assets/3349f180-fd9d-4765-b4df-55dfa2640c32" />
+
+AND GATE :
+
+<img width="1200" height="1600" alt="AND GATE" src="https://github.com/user-attachments/assets/877c61ca-d93d-4607-a0df-de547f573827" />
+
+OR GATE :
+
+<img width="1200" height="1600" alt="OR GATE" src="https://github.com/user-attachments/assets/7f28b32a-dc1a-4d33-a0ae-2726a6e10c59" />
+
+
 # Viva-Voce Questions
 
 •	What is a logic gate?
